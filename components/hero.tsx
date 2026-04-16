@@ -1,14 +1,15 @@
 'use client'
 
 import { useEffect, useRef } from 'react'
+import Image from 'next/image'
 import Link from 'next/link'
 import { ChevronDown } from 'lucide-react'
 
 export default function Hero() {
-  const headingRef = useRef<HTMLHeadingElement>(null)
+  const contentRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
-    const el = headingRef.current
+    const el = contentRef.current
     if (!el) return
     el.classList.add('opacity-100', 'translate-y-0')
   }, [])
@@ -16,36 +17,48 @@ export default function Hero() {
   return (
     <section
       id="inicio"
-      className="relative min-h-screen flex items-center justify-center overflow-hidden"
+      className="relative min-h-screen flex items-center justify-center overflow-hidden bg-background"
       aria-label="Sección principal"
     >
-      {/* Background image */}
+      {/* Logo as full-bleed background */}
+      <div className="absolute inset-0" aria-hidden="true">
+        <Image
+          src="/infierno24-logo.png"
+          alt=""
+          fill
+          priority
+          className="object-cover object-center"
+          sizes="100vw"
+        />
+      </div>
+
+      {/* Heavy dark gradient overlay — stronger at top/bottom so text is readable */}
       <div
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: "url('/hero-bg.jpg')" }}
+        className="absolute inset-0"
+        style={{
+          background:
+            'linear-gradient(to bottom, oklch(0.08 0 0 / 0.85) 0%, oklch(0.08 0 0 / 0.45) 40%, oklch(0.08 0 0 / 0.55) 70%, oklch(0.08 0 0 / 1) 100%)',
+        }}
         aria-hidden="true"
       />
 
-      {/* Dark overlay */}
-      <div
-        className="absolute inset-0 bg-gradient-to-b from-background/70 via-background/60 to-background"
-        aria-hidden="true"
-      />
-
-      {/* Neon radial glow */}
+      {/* Red neon radial glow mirroring the logo palette */}
       <div
         className="absolute inset-0 pointer-events-none"
         style={{
           background:
-            'radial-gradient(ellipse 80% 50% at 50% 30%, oklch(0.6 0.26 27 / 0.12) 0%, transparent 70%)',
+            'radial-gradient(ellipse 70% 55% at 50% 45%, oklch(0.55 0.28 27 / 0.18) 0%, transparent 65%)',
         }}
         aria-hidden="true"
       />
 
       {/* Content */}
-      <div className="relative z-10 text-center px-4 sm:px-6 max-w-5xl mx-auto">
+      <div
+        ref={contentRef}
+        className="relative z-10 text-center px-4 sm:px-6 max-w-5xl mx-auto opacity-0 translate-y-4 transition-all duration-700 ease-out"
+      >
         {/* Badge */}
-        <div className="inline-flex items-center gap-2 mb-6 px-4 py-2 rounded-full border border-primary/50 bg-primary/10 backdrop-blur-sm">
+        <div className="inline-flex items-center gap-2 mb-6 px-4 py-2 rounded-full border border-primary/50 bg-background/40 backdrop-blur-sm">
           <span className="relative flex h-2 w-2">
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75" />
             <span className="relative inline-flex rounded-full h-2 w-2 bg-primary" />
@@ -56,11 +69,8 @@ export default function Hero() {
         </div>
 
         {/* Main heading */}
-        <h1
-          ref={headingRef}
-          className="opacity-0 translate-y-4 transition-all duration-700 ease-out font-display font-bold uppercase tracking-tight"
-        >
-          <span className="block text-6xl sm:text-8xl md:text-[10rem] leading-none text-foreground">
+        <h1 className="font-display font-bold uppercase tracking-tight">
+          <span className="block text-6xl sm:text-8xl md:text-[10rem] leading-none text-foreground drop-shadow-lg">
             Abierto
           </span>
           <span className="block text-6xl sm:text-8xl md:text-[10rem] leading-none text-primary neon-text-red">

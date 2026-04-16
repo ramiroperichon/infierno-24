@@ -1,8 +1,9 @@
 'use client'
 
 import { useState, useEffect } from 'react'
+import Image from 'next/image'
 import Link from 'next/link'
-import { Menu, X, Flame } from 'lucide-react'
+import { Menu, X } from 'lucide-react'
 
 const navLinks = [
   { label: 'Inicio', href: '#inicio' },
@@ -33,16 +34,15 @@ export default function Header() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
-          <Link href="#inicio" className="flex items-center gap-2 group">
-            <div className="relative flex items-center justify-center w-10 h-10 rounded-lg bg-primary neon-glow-btn">
-              <Flame className="w-6 h-6 text-primary-foreground" aria-hidden="true" />
-            </div>
-            <span
-              className="font-display text-xl md:text-2xl font-bold tracking-wider text-primary neon-text-red uppercase"
-              aria-label="Infiermo 24"
-            >
-              Infiermo <span className="text-accent neon-text-orange">24</span>
-            </span>
+          <Link href="#inicio" className="flex items-center group" aria-label="Infierno 24 – inicio">
+            <Image
+              src="/infierno24-logo.png"
+              alt="Infierno 24"
+              width={80}
+              height={80}
+              className="h-12 w-auto md:h-16 object-contain drop-shadow-[0_0_8px_oklch(0.55_0.28_27)]"
+              priority
+            />
           </Link>
 
           {/* Desktop nav */}
