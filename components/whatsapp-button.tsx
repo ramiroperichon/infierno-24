@@ -7,10 +7,10 @@ export default function WhatsAppButton() {
   const [showTooltip, setShowTooltip] = useState(false)
 
   const waUrl =
-    'https://wa.me/5491112345678?text=Hola%20Infiermo%2024%2C%20quiero%20consultar...'
+    'https://wa.me/543773466670?text=Hola%20Infiermo%2024%2C%20quiero%20consultar...'
 
   return (
-    <div className="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3">
+    <div className="fixed bottom-30 right-6 z-50 flex flex-col items-end gap-3">
       {/* Tooltip / mini card */}
       {showTooltip && (
         <div className="bg-card border border-border rounded-xl shadow-2xl p-4 w-56 animate-in fade-in slide-in-from-bottom-2 duration-200">
@@ -57,3 +57,5 @@ export default function WhatsAppButton() {
     </div>
   )
 }
+
+

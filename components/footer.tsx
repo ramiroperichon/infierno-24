@@ -23,7 +23,7 @@ export default function Footer() {
                 <Flame className="w-5 h-5 text-primary-foreground" aria-hidden="true" />
               </div>
               <span className="font-display text-xl font-bold uppercase tracking-wider text-primary neon-text-red">
-                Infiermo <span className="text-accent neon-text-orange">24</span>
+                Infierno <span className="text-accent neon-text-orange">24</span>
               </span>
             </div>
             <p className="text-sm text-muted-foreground leading-relaxed max-w-xs">
@@ -68,41 +68,41 @@ export default function Footer() {
             <div className="flex flex-col gap-3">
               <div className="flex items-start gap-2 text-sm text-muted-foreground">
                 <MapPin className="w-4 h-4 mt-0.5 flex-shrink-0 text-primary" aria-hidden="true" />
-                <span>Av. Siempre Viva 742, Buenos Aires</span>
+                <span>Calle P.N.Silva</span>
               </div>
               <a
-                href="https://wa.me/5491112345678"
+                href="https://wa.me/543773466670"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-sm text-muted-foreground hover:text-primary transition-colors duration-200"
               >
-                WhatsApp: +54 9 11 1234-5678
+                WhatsApp: +54 3773 466670
               </a>
               <a
-                href="tel:+541112345678"
+                href="tel:+543773466670"
                 className="text-sm text-muted-foreground hover:text-primary transition-colors duration-200"
               >
-                Tel: +54 11 1234-5678
+                Tel: +54 3773 466670
               </a>
             </div>
 
             {/* Social */}
             <div className="flex items-center gap-3 mt-5">
               <a
-                href="https://instagram.com/infiermo24"
+                href="https://instagram.com/infierno24"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-9 h-9 rounded-lg border border-border bg-muted flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary/50 transition-all duration-200"
-                aria-label="Instagram de Infiermo 24"
+                aria-label="Instagram de Infierno 24"
               >
                 <Instagram className="w-4 h-4" />
               </a>
               <a
-                href="https://facebook.com/infiermo24"
+                href="https://facebook.com/infierno24"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-9 h-9 rounded-lg border border-border bg-muted flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary/50 transition-all duration-200"
-                aria-label="Facebook de Infiermo 24"
+                aria-label="Facebook de Infierno 24"
               >
                 <Facebook className="w-4 h-4" />
               </a>
@@ -113,10 +113,16 @@ export default function Footer() {
         {/* Divider */}
         <div className="border-t border-border pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted-foreground">
           <p>
-            &copy; {currentYear} Infiermo 24 – Abierto las 24 horas
+            &copy; {currentYear} Infierno 24 – Abierto las 24 horas
           </p>
-          <p className="font-display uppercase tracking-widest text-primary/60">
+          
+          <p className="text-xs font-bold uppercase tracking-[0.2em] text-primary mb-3">
             Nunca dormimos.
+          </p>
+          <p>
+            <span className="font-display uppercase tracking-widest text-primary/60">
+              Desarrollado por Ramiro
+            </span>
           </p>
         </div>
       </div>

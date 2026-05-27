@@ -1,8 +1,8 @@
 import { MapPin, Clock, Navigation } from 'lucide-react'
 
 export default function Ubicacion() {
-  const address = 'Av. Siempre Viva 742, Buenos Aires'
-  const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`
+  const address = ' Calle P.N.Silva'
+  const mapsUrl = `src="https://www.google.com/maps/embed?pb=!4v1779918322985!6m8!1m7!1s5s85Fq_bvpPLUMPvPnFMfw!2m2!1d-29.34079455308123!2d-58.60909392597049!3f218.8528187677196!4f-2.189178610973812!5f0.7820865974627469"`
 
   return (
     <section
@@ -30,15 +30,15 @@ export default function Ubicacion() {
           {/* Map embed */}
           <div className="lg:col-span-3 rounded-2xl overflow-hidden border border-border neon-border-red relative">
             <iframe
-              title="Mapa de Infiermo 24"
-              src={`https://www.google.com/maps/embed/v1/place?key=AIzaSyD-9tSrke72PouQMnMX-a7eZSW0jkFMBWY&q=${encodeURIComponent(address)}`}
-              width="100%"
-              height="400"
-              style={{ border: 0, filter: 'invert(90%) hue-rotate(180deg)' }}
-              allowFullScreen
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              aria-label="Mapa de ubicación del kiosco Infiermo 24"
+               title="Mapa de Infierno 24"
+              src="https://www.google.com/maps/embed?pb=!4v1779918982488!6m8!1m7!1s5s85Fq_bvpPLUMPvPnFMfw!2m2!1d-29.34079455308123!2d-58.60909392597049!3f212.14290482361844!4f-9.33012006643736!5f1.1924812503605782"
+                  width="100%"
+                  height="400"
+                  style={{ border: 0 }}
+                  allowFullScreen
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  aria-label="Mapa de ubicación del kiosco Infierno 24"
             />
             {/* Overlay tint to keep neon vibe */}
             <div
@@ -104,3 +104,4 @@ export default function Ubicacion() {
     </section>
   )
 }
+

@@ -35,14 +35,14 @@ export default function Header() {
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
           <Link href="#inicio" className="flex items-center group" aria-label="Infierno 24 – inicio">
-            <Image
-              src="/infierno24-logo.png"
+          {/*<Image
+             src="/infierno24-logo.png"
               alt="Infierno 24"
               width={80}
               height={80}
               className="h-12 w-auto md:h-16 object-contain drop-shadow-[0_0_8px_oklch(0.55_0.28_27)]"
               priority
-            />
+            />*/}
           </Link>
 
           {/* Desktop nav */}

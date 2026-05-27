@@ -4,8 +4,8 @@ const contactMethods = [
   {
     icon: MessageCircle,
     label: 'WhatsApp',
-    value: '+54 9 11 1234-5678',
-    href: 'https://wa.me/5491112345678?text=Hola%20Infiermo%2024%2C%20quiero%20consultar...',
+    value: '+54 3773 466670',
+    href: 'https://wa.me/543773466670?text=Hola%20Infiermo%2024%2C%20quiero%20consultar...',
     highlight: true,
     cta: 'Escribinos por WhatsApp',
     description: 'Respondemos al instante, a toda hora.',
@@ -13,8 +13,8 @@ const contactMethods = [
   {
     icon: Phone,
     label: 'Teléfono',
-    value: '+54 11 1234-5678',
-    href: 'tel:+541112345678',
+    value: '+54 3773 466670',
+    href: 'tel:+543773466670',
     highlight: false,
     cta: 'Llamanos',
     description: 'Llamá y te atendemos de inmediato.',
@@ -25,14 +25,14 @@ const socialLinks = [
   {
     icon: Instagram,
     label: 'Instagram',
-    handle: '@infiermo24',
-    href: 'https://instagram.com/infiermo24',
+    handle: '@infierno24',
+    href: 'https://instagram.com/infierno24',
   },
   {
     icon: Facebook,
     label: 'Facebook',
-    handle: 'Infiermo 24',
-    href: 'https://facebook.com/infiermo24',
+    handle: 'Infierno 24',
+    href: 'https://facebook.com/infierno24',
   },
 ]
 
