@@ -1,9 +1,8 @@
 import { MapPin, Clock, Navigation } from 'lucide-react'
 
 export default function Ubicacion() {
-  const address = ' Calle P.N.Silva'
-  const mapsUrl = `src="https://www.google.com/maps/embed?pb=!4v1779918322985!6m8!1m7!1s5s85Fq_bvpPLUMPvPnFMfw!2m2!1d-29.34079455308123!2d-58.60909392597049!3f218.8528187677196!4f-2.189178610973812!5f0.7820865974627469"`
-
+  const address = ' Calle P.N.Silva '
+  const mapsUrl = `https://maps.app.goo.gl/K3tmKVKC6X5eZAY86`
   return (
     <section
       id="ubicacion"

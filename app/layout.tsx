@@ -15,10 +15,26 @@ const oswald = Oswald({
 })
 
 export const metadata: Metadata = {
-  title: 'Infiermo 24 – Kiosco Abierto las 24 Horas',
+  title: 'Infierno 24 – Kiosco Abierto las 24 Horas',
   description:
-    'Kiosco Infiermo 24 – Todo lo que necesitás, a cualquier hora. Bebidas, snacks, cigarrillos, recargas y más. Abierto las 24 horas, los 365 días del año.',
-  keywords: ['kiosco', 'abierto 24 horas', 'infiermo 24', 'bebidas', 'snacks', 'recargas'],
+    'Kiosco Infierno 24 – Todo lo que necesitás, a cualquier hora. Bebidas, snacks, cigarrillos, recargas y más. Abierto las 24 horas, los 365 días del año.',
+ openGraph: {
+    title: 'Infierno 24 – Kiosco Abierto las 24 Horas',
+    description: 'Todo lo que necesitás, a cualquier hora.',
+    url: 'https://v0-infierno-24.vercel.app',
+    siteName: 'Infierno 24',
+    images: [
+      {
+        url: 'https://v0-infierno-24.vercel.app/infierno24-logo.png',
+        width: 1200,
+        height: 630,
+        alt: 'Infiermo 24 – Kiosco 24 horas',
+      },
+    ],
+    type: 'website',
+  },
+keywords: ['kiosco', 'abierto 24 horas', 'infierno 24', 'bebidas', 'snacks', 'recargas'],
+
 }
 
 export default function RootLayout({
@@ -32,3 +48,4 @@ export default function RootLayout({
     </html>
   )
 }
+

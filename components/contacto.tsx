@@ -5,7 +5,7 @@ const contactMethods = [
     icon: MessageCircle,
     label: 'WhatsApp',
     value: '+54 3773 466670',
-    href: 'https://wa.me/543773466670?text=Hola%20Infiermo%2024%2C%20quiero%20consultar...',
+    href: 'https://wa.me/543773466670?text=Hola%20Infierno%2024%2C%20quiero%20consultar...',
     highlight: true,
     cta: 'Escribinos por WhatsApp',
     description: 'Respondemos al instante, a toda hora.',
@@ -117,7 +117,7 @@ export default function Contacto() {
           })}
         </div>
 
-        {/* Social links */}
+        {/* Social links */}{/*
         <div className="text-center">
           <p className="text-xs font-bold uppercase tracking-[0.3em] text-muted-foreground mb-6">
             Seguinos en redes
@@ -141,6 +141,7 @@ export default function Contacto() {
             })}
           </div>
         </div>
+        */}
       </div>
     </section>
   )

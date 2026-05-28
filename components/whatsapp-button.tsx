@@ -7,7 +7,7 @@ export default function WhatsAppButton() {
   const [showTooltip, setShowTooltip] = useState(false)
 
   const waUrl =
-    'https://wa.me/543773466670?text=Hola%20Infiermo%2024%2C%20quiero%20consultar...'
+    'https://wa.me/543773466670?text=Hola%20Infierno%2024%2C%20quiero%20consultar...'
 
   return (
     <div className="fixed bottom-30 right-6 z-50 flex flex-col items-end gap-3">
